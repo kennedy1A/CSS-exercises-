@@ -1,0 +1,83 @@
+body {
+    background-color: black;
+    border: 1px solid transparent;
+    margin: 
+}
+
+img {
+    width: 450px;
+    border-radius: 9%;
+    padding: 40px 0px;
+    
+}
+header {
+    font-family: calibri;
+    font-size: 30px;
+    color: black;
+    font-weight:900;
+    padding: 50px 0px 30px 0px;
+}
+.link {
+    font-family: calibri;
+    color: black;
+    padding-bottom: 100px;
+    font-size: 20px;
+    }
+
+#buttons {
+    background-color:rgb(226, 109, 66);
+    border: 0px solid transparent;
+    border-radius: 2px;
+    width: 80px;
+    height: 30px;
+    color: rgb(244, 231, 231);
+    font-family: calibri;
+    font-size: 18px;
+    }
+h1 {
+    font-family: calibri;
+    font-size: 35px;
+    font-weight: bold;
+}
+strong {
+    font-family: calibri;
+    font-weight: bold;
+}
+h2 {
+    font-family: calibri;
+    
+}
+
+p {
+    font-family: calibri;
+    font-size: 18px;
+}
+button {
+    background-color: rgb(250, 137, 38);
+    color: white;
+    border: 0px solid transparent;
+    width: 450px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 10px;
+}
+footer {
+    border: 1px solid transparent;
+    background-color: rgb(63, 60, 60);
+    text-align: center;
+    color: rgb(180, 169, 169);
+    margin: 0px 60px 44px 0px;
+    position: relative;
+    left: 55px;
+    width: 485px;
+}
+.newsec{
+    height: 1068px;
+    width: 450px;
+    background-color: rgb(246, 233, 216);
+    border: 1px solid transparent;
+    margin: 55px 0px 0px 55px;
+    padding: 3%;
+    
+}
